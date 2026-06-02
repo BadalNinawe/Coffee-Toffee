@@ -11,5 +11,15 @@ Backend/.env
 Frontend/dist/
 Frontend/build/
 
-# Ignore logs
+# Build Files
+dist/
+build/
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Logs
+logs/
 *.log
+npm-debug.log*
