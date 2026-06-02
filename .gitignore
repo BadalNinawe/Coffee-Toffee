@@ -1,0 +1,15 @@
+Frontend/node_modules/
+
+Backend/node_modules/
+
+
+Frontend/.env
+Backend/.env
+
+
+# Ignore build folders
+Frontend/dist/
+Frontend/build/
+
+# Ignore logs
+*.log
